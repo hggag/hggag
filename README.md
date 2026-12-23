@@ -8,9 +8,9 @@ Front-end developer (JavaScript, React) moving into software testing and test au
 - Personal projects with React and Next.js
 
 ## Featured projects
-- [order-ticket-assistant](https://github.com/hggag/order-ticket-assistant): transfers order data from a dashboard into helpdesk tickets and shows staff status on orders
+- [support-floor-toolkit](https://github.com/hggag/support-floor-toolkit): shows which team members are on an order, and transfers order data into helpdesk tickets
+- [order-ticket-assistant](https://github.com/hggag/order-ticket-assistant): opens a pre-filled helpdesk ticket from the order page in one click
 - [ticket-to-mail](https://github.com/hggag/ticket-to-mail): builds complaint e-mails and picks the right recipients from the ticket
-- [cs-helper-extension](https://github.com/hggag/cs-helper-extension): helps agents extract order and customer data during calls
 
 *Sanitized portfolio versions of internal tools. All company-specific data was removed.*
 
